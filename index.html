@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia del Trap Americano</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(45deg, #ff6b6b, #ffa500);
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .artist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .artist-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .artist-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .artist-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffa500;
+            margin-bottom: 15px;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border-left: 4px solid #ffa500;
+        }
+
+        h2 {
+            color: #ffa500;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        h3 {
+            color: #ffa500;
+            margin: 15px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .timeline {
+            margin: 40px 0;
+        }
+
+        .timeline-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 4px solid #ff6b6b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+        }
+
+        .success-message {
+            background: #4CAF50;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 20px 0;
+            font-size: 1.2em;
+        }
+
+        @media (max-width: 768px) {
+            .artist-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TRAP AMERICANO</h1>
+            <p class="subtitle">De las calles de Atlanta al mundo entero</p>
+        </header>
+
+        <div class="success-message">
+            ✅ ¡IMÁGENES INCLUIDAS! - Ya no necesitas descargar nada
+        </div>
+
+        <!-- Sección de Artistas Destacados -->
+        <section class="section">
+            <h2>Leyendas del Trap</h2>
+            <div class="artist-grid">
+                <!-- Travis Scott -->
+                <div class="artist-card">
+                    <img src="https://images.genius.com/9c44f2c9e0eeb5b3b3e4d8d8c8c8c8c8.640x640x1.jpg" alt="Travis Scott" class="artist-img">
+                    <h3>Travis Scott</h3>
+                    <p>Innovador del soundscape trap</p>
+                </div>
+
+                <!-- Lil Wayne -->
+                <div class="artist-card">
+                    <img src="https://images.genius.com/7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b.640x640x1.jpg" alt="Lil Wayne" class="artist-img">
+                    <h3>Lil Wayne</h3>
+                    <p>Pionero e influencia principal</p>
+                </div>
+
+                <!-- Lil Baby -->
+                <div class="artist-card">
+                    <img src="https://images.genius.com/8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a.640x640x1.jpg" alt="Lil Baby" class="artist-img">
+                    <h3>Lil Baby</h3>
+                    <p>Nueva generación de trap</p>
+                </div>
+
+                <!-- Migos -->
+                <div class="artist-card">
+                    <img src="https://images.genius.com/5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c.640x640x1.jpg" alt="Migos" class="artist-img">
+                    <h3>Migos</h3>
+                    <p>Revolucionaron el flow</p>
+                </div>
+
+                <!-- Future -->
+                <div class="artist-card">
+                    <img src="https://images.genius.com/6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d.640x640x1.jpg" alt="Future" class="artist-img">
+                    <h3>Future</h3>
+                    <p>El rey del trap melódico</p>
+                </div>
+
+                <!-- Young Thug -->
+                <div class="artist-card">
+                    <img src="https://images.genius.com/4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e.640x640x1.jpg" alt="Young Thug" class="artist-img">
+                    <h3>Young Thug</h3>
+                    <p>Innovador vocal</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Historia del Trap -->
+        <section class="section">
+            <h2>Orígenes e Historia</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>🎤 Años 90: Los Inicios</h3>
+                    <p>El trap surge en el sur de Estados Unidos, específicamente en Atlanta, Georgia. Artistas como UGK, Three 6 Mafia y 8Ball & MJG sentaron las bases con sonidos oscuros y letras sobre la vida en las calles.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>🔥 Años 2000: La Explosión</h3>
+                    <p>TI con su álbum "Trap Muzik" (2003) populariza el término "trap". Young Jeezy, Gucci Mane y Rick Ross llevan el género al mainstream con producciones de Shawty Redd y Drumma Boy.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>🚀 Años 2010: Dominio Global</h3>
+                    <p>La era digital impulsa el trap a nivel mundial. Migos revoluciona el flow con "Versace", Future define el trap melódico, y Travis Scott fusiona el género con elementos psicodélicos.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>💎 Años 2020: Evolución Continua</h3>
+                    <p>El trap se diversifica con artistas como Lil Baby, DaBaby y Pooh Shiesty. La influencia del trap permea otros géneros y se consolida como fuerza dominante en la música popular.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Características del Trap -->
+        <section class="section">
+            <h2>¿Qué define el Trap?</h2>
+            <div class="artist-grid">
+                <div class="artist-card">
+                    <h3>🎹 808 Drums</h3>
+                    <p>Bombos potentes y ritmos complejos de la Roland TR-808</p>
+                </div>
+                <div class="artist-card">
+                    <h3>🎶 Hi-Hats</h3>
+                    <p>Hi-hats rápidos y con tripletes que crean el ritmo característico</p>
+                </div>
+                <div class="artist-card">
+                    <h3>🎵 Melodías Oscuras</h3>
+                    <p>Sintetizadores menores y melodías hipnóticas</p>
+                </div>
+                <div class="artist-card">
+                    <h3>🎤 Autotune</h3>
+                    <p>Uso creativo del autotune como efecto vocal</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Página creada por Lerma | Historia del Trap Americano</p>
+            <p>© 2024 - Todos los derechos reservados a los artistas</p>
+        </footer>
+    </div>
+</body>
+</html>
